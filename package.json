@@ -1,41 +1,41 @@
 {
-  "name": "nestjs-graphql-sinon",
-  "version": "1.0.0",
-  "description": "Ejemplo NestJS con GraphQL y pruebas mockeando servicio con Sinon",
-  "main": "dist/main.js",
-  "scripts": {
-    "start": "nest start",
-    "start:dev": "nest start --watch",
-    "test": "jest"
-  },
-  "dependencies": {
-    "@apollo/server": "^4.12.2",
-    "@nestjs/apollo": "^13.1.0",
-    "@nestjs/cli": "^11.0.10",
-    "@nestjs/common": "^11.1.6",
-    "@nestjs/core": "^11.1.6",
-    "@nestjs/graphql": "^13.1.0",
-    "@nestjs/platform-express": "^11.1.6",
-    "@nestjs/swagger": "^11.2.0",
-    "@prisma/client": "^6.14.0",
-    "apollo-server-express": "^3.13.0",
-    "graphql": "^16.11.0",
-    "reflect-metadata": "^0.2.2",
-    "rxjs": "^7.8.2",
-    "swagger-ui-express": "^5.0.1"
-  },
-  "devDependencies": {
-    "@nestjs/testing": "^11.1.6",
-    "@types/chai": "^5.2.2",
-    "@types/jest": "^30.0.0",
-    "@types/node": "^24.2.1",
-    "@types/sinon": "^17.0.4",
-    "chai": "^5.2.1",
-    "jest": "^30.0.5",
-    "prisma": "^6.14.0",
-    "sinon": "^21.0.0",
-    "ts-jest": "^29.4.1",
-    "ts-node": "^10.9.2",
-    "typescript": "^5.9.2"
-  }
+    "name": "nestjs-graphql-sinon",
+    "version": "1.0.0",
+    "description": "Ejemplo NestJS con GraphQL y pruebas mockeando servicio con Sinon",
+    "main": "dist/main.js",
+    "scripts": {
+        "start": "nest start",
+        "start:dev": "nest start --watch",
+        "test": "jest --coverage"
+    },
+    "dependencies": {
+        "@apollo/server": "^4.12.2",
+        "@nestjs/apollo": "^13.1.0",
+        "@nestjs/cli": "^11.0.10",
+        "@nestjs/common": "^11.1.6",
+        "@nestjs/core": "^11.1.6",
+        "@nestjs/graphql": "^13.1.0",
+        "@nestjs/platform-express": "^11.1.6",
+        "@nestjs/swagger": "^11.2.0",
+        "@prisma/client": "^6.14.0",
+        "apollo-server-express": "^3.13.0",
+        "graphql": "^16.11.0",
+        "reflect-metadata": "^0.2.2",
+        "rxjs": "^7.8.2",
+        "swagger-ui-express": "^5.0.1"
+    },
+    "devDependencies": {
+        "@nestjs/testing": "^11.1.6",
+        "@types/chai": "^5.2.2",
+        "@types/jest": "^30.0.0",
+        "@types/node": "^24.2.1",
+        "@types/sinon": "^17.0.4",
+        "chai": "^5.2.1",
+        "jest": "^30.0.5",
+        "prisma": "^6.14.0",
+        "sinon": "^21.0.0",
+        "ts-jest": "^29.4.1",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.9.2"
+    }
 }
