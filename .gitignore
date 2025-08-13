@@ -1,0 +1,9 @@
+node_modules
+.env
+prisma/migrations
+prisma/dev.db
+/generated/prisma
+
+# Ignorar archivos de compilación
+dist/
+*.js.map
